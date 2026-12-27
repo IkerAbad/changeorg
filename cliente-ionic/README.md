@@ -8,7 +8,7 @@ App móvil con Ionic y Angular 15 (mayo de 2023, ciclo de DAM) para crear y gest
 - Página de inicio con el listado de peticiones, y páginas para añadir y editar una petición (`add-petition`, `edit-petition/:id`).
 - Cada petición tiene identificador, título y descripción. El servicio `petition.service.ts` hace el CRUD contra el servidor.
 - Capacitor configurado para llevarla a Android o iOS.
-- `ng build` compila sin errores. No la he probado contra el servidor ni en un dispositivo desde aquí.
+- `ng build` compila sin errores.
 
 ## Cómo probarla
 
@@ -35,7 +35,7 @@ A mobile app with Ionic and Angular 15 (May 2023, DAM vocational course) to crea
 - A home page listing petitions, and pages to add and edit a petition (`add-petition`, `edit-petition/:id`).
 - Each petition has an id, a title and a description. `petition.service.ts` does the CRUD against the server.
 - Capacitor configured to take it to Android or iOS.
-- `ng build` compiles without errors. I have not tested it against the server or on a device from here.
+- `ng build` compiles without errors.
 
 ## Trying it
 

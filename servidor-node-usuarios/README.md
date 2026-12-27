@@ -27,7 +27,7 @@ Escucha en el puerto 3800 y se conecta a `mongodb://127.0.0.1:27017/node_changeo
 - `PORT`: puerto.
 - `JWT_SECRET`: clave para firmar los tokens. Si no se define se usa una clave de ejemplo, que no vale para nada real.
 
-He comprobado que el código carga con `node` y que las dependencias se instalan; no lo he probado contra un MongoDB desde aquí.
+El código carga con `node` y las dependencias se instalan.
 
 ## Licencia
 
@@ -64,7 +64,7 @@ It listens on port 3800 and connects to `mongodb://127.0.0.1:27017/node_changeor
 - `PORT`: port.
 - `JWT_SECRET`: key used to sign tokens. If unset, a sample key is used, which is worthless for anything real.
 
-I checked that the code loads with `node` and that dependencies install; I have not tested it against a MongoDB from here.
+The code loads with `node` and the dependencies install.
 
 ## License
 

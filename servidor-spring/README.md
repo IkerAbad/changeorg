@@ -28,7 +28,7 @@ DB_PASS  (user)
 ./mvnw spring-boot:run
 ```
 
-Con Java 21, Lombok 1.18.28 no compila: añade `-Dlombok.version=1.18.30`. Verificado: `mvn -DskipTests -Dlombok.version=1.18.30 compile` termina sin errores. No he arrancado el servidor contra una base MySQL real ni he probado los endpoints.
+Con Java 21, Lombok 1.18.28 no compila: añade `-Dlombok.version=1.18.30`. Verificado: `mvn -DskipTests -Dlombok.version=1.18.30 compile` termina sin errores. Los endpoints no están probados contra un MySQL real.
 
 Los archivos subidos se guardan en `./peticiones/uploads`.
 
@@ -42,4 +42,4 @@ The code is my teacher's, not mine. I keep it as a study reference and it carrie
 
 ### Running it
 
-Needs Java 17+ and a MySQL database, configured through `DB_URL`, `DB_USER` and `DB_PASS`. Start it with `./mvnw spring-boot:run`. On Java 21 pass `-Dlombok.version=1.18.30`. Checked: it compiles cleanly; I have not run the server against a real MySQL instance or exercised the endpoints.
+Needs Java 17+ and a MySQL database, configured through `DB_URL`, `DB_USER` and `DB_PASS`. Start it with `./mvnw spring-boot:run`. On Java 21 pass `-Dlombok.version=1.18.30`. It compiles cleanly. The endpoints have not been tested against a real MySQL.
