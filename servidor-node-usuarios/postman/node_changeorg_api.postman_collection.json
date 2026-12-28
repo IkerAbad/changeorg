@@ -13,7 +13,7 @@
 				"header": [],
 				"body": {
 					"mode": "raw",
-					"raw": "{\"name\":\"Iker,\r\n\"email\":\"iker@gmail.com\",\r\n\"password\":\"iker\"}"
+					"raw": "{\"name\":\"Iker,\r\n\"email\":\"iker@example.com\",\r\n\"password\":\"iker\"}"
 				},
 				"url": {
 					"raw": "http://localhost:3800/api/saveUser",
@@ -85,7 +85,7 @@
 				"header": [],
 				"body": {
 					"mode": "raw",
-					"raw": "{\r\n    \"email\":\"iker@gmail.com\",\r\n    \"password\":\"iker\"\r\n}"
+					"raw": "{\r\n    \"email\":\"iker@example.com\",\r\n    \"password\":\"iker\"\r\n}"
 				},
 				"url": {
 					"raw": "http://localhost:3800/api/login",
